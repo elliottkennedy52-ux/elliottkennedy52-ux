@@ -13,6 +13,7 @@ Enterprise IT & Information Security professional with **5+ years** of experienc
 
 ### Featured Security Engineering Projects
 
+* **[`security-lab-suite`](https://github.com/elliottkennedy52-ux/security-lab-suite)** — Unified Python `tkinter` desktop GUI control plane and `.desktop` launcher wrapping 10 security engineering & auditing CLI tools into a single workflow.
 * **[`email-auth-phish-auditor`](https://github.com/elliottkennedy52-ux/email-auth-phish-auditor)** — Zero-dependency Python CLI auditor inspecting raw `.eml` emails and `SPF`/`DKIM`/`DMARC` DNS posture for spoofing, dangerous attachments, and phishing URLs.
 * **[`sbom-supply-chain-auditor`](https://github.com/elliottkennedy52-ux/sbom-supply-chain-auditor)** — Zero-dependency Python CLI auditor inspecting CycloneDX SBOMs and `requirements.txt` manifests for NTIA metadata gaps, typosquatting, and vulnerable dependencies.
 * **[`iac-misconfig-auditor`](https://github.com/elliottkennedy52-ux/iac-misconfig-auditor)** — Zero-dependency Python CLI policy-as-code auditor scanning Terraform (`.tf`) and Kubernetes (`.yaml`) manifests for cloud misconfigurations with CI/CD gate enforcement.
