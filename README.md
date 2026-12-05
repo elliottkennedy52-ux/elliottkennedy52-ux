@@ -13,6 +13,7 @@ Enterprise IT & Information Security professional with **5+ years** of experienc
 
 ### Featured Security Engineering Projects
 
+* **[`email-auth-phish-auditor`](https://github.com/elliottkennedy52-ux/email-auth-phish-auditor)** — Zero-dependency Python CLI auditor inspecting raw `.eml` emails and `SPF`/`DKIM`/`DMARC` DNS posture for spoofing, dangerous attachments, and phishing URLs.
 * **[`sbom-supply-chain-auditor`](https://github.com/elliottkennedy52-ux/sbom-supply-chain-auditor)** — Zero-dependency Python CLI auditor inspecting CycloneDX SBOMs and `requirements.txt` manifests for NTIA metadata gaps, typosquatting, and vulnerable dependencies.
 * **[`iac-misconfig-auditor`](https://github.com/elliottkennedy52-ux/iac-misconfig-auditor)** — Zero-dependency Python CLI policy-as-code auditor scanning Terraform (`.tf`) and Kubernetes (`.yaml`) manifests for cloud misconfigurations with CI/CD gate enforcement.
 * **[`vuln-triage-engine`](https://github.com/elliottkennedy52-ux/vuln-triage-engine)** — Zero-dependency Python CLI vulnerability management engine correlating Nessus CSV scan exports with CISA KEV, CVSS v3 scores, and asset criticality to assign remediation SLAs.
