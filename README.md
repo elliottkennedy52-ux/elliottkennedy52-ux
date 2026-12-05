@@ -1,7 +1,7 @@
 ### Hi there, I'm Elliott Kennedy
 **Information Security Engineer & Enterprise IT Operations Specialist** | Savannah, GA
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.comelliott-kennedy-sec/)
 [![B.S. Cybersecurity](https://img.shields.io/badge/SNHU-B.S._Cybersecurity-003366?style=flat)](https://www.snhu.edu/)
 [![CompTIA Network+](https://img.shields.io/badge/CompTIA-Network+-C8202F?style=flat)](https://www.comptia.org/)
 [![CompTIA A+](https://img.shields.io/badge/CompTIA-A+-C8202F?style=flat)](https://www.comptia.org/)
@@ -13,7 +13,7 @@ Enterprise IT & Information Security professional with **5+ years** of experienc
 
 ### Featured Security Engineering Projects
 
-* **[`iac-misconfig-auditor`](https://github.com)** — Zero-dependency Python CLI policy-as-code auditor scanning Terraform (`.tf`) and Kubernetes (`.yaml`) manifests for cloud misconfigurations with CI/CD gate enforcement.
+* **[`iac-misconfig-auditor`](https://github.comiac-misconfig-auditor)** — Zero-dependency Python CLI policy-as-code auditor scanning Terraform (`.tf`) and Kubernetes (`.yaml`) manifests for cloud misconfigurations with CI/CD gate enforcement.
 * **[`vuln-triage-engine`](https://github.com/elliottkennedy52-ux/vuln-triage-engine)** — Zero-dependency Python CLI vulnerability management engine correlating Nessus CSV scan exports with CISA KEV, CVSS v3 scores, and asset criticality to assign remediation SLAs.
 * **[`entra-rbac-auditor`](https://github.com/elliottkennedy52-ux/entra-rbac-auditor)** — Zero-dependency Python CLI policy-as-code auditor evaluating Microsoft Entra ID & RBAC JSON exports for privilege creep, MFA gaps, stale guests, and Conditional Access drift.
 * **[`sentinel-kql-hunting-pack`](https://github.com/elliottkennedy52-ux/sentinel-kql-hunting-pack)** — MITRE ATT&CK-mapped Microsoft Sentinel KQL detection rules covering Entra ID sign-in anomalies, Intune compliance drift, and Linux SSH brute-force correlation.
