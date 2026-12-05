@@ -13,6 +13,7 @@ Enterprise IT & Information Security professional with **5+ years** of experienc
 
 ### Featured Security Engineering Projects
 
+* **[`sbom-supply-chain-auditor`](https://github.com/elliottkennedy52-ux/sbom-supply-chain-auditor)** — Zero-dependency Python CLI auditor inspecting CycloneDX SBOMs and `requirements.txt` manifests for NTIA metadata gaps, typosquatting, and vulnerable dependencies.
 * **[`iac-misconfig-auditor`](https://github.com/elliottkennedy52-ux/iac-misconfig-auditor)** — Zero-dependency Python CLI policy-as-code auditor scanning Terraform (`.tf`) and Kubernetes (`.yaml`) manifests for cloud misconfigurations with CI/CD gate enforcement.
 * **[`vuln-triage-engine`](https://github.com/elliottkennedy52-ux/vuln-triage-engine)** — Zero-dependency Python CLI vulnerability management engine correlating Nessus CSV scan exports with CISA KEV, CVSS v3 scores, and asset criticality to assign remediation SLAs.
 * **[`entra-rbac-auditor`](https://github.com/elliottkennedy52-ux/entra-rbac-auditor)** — Zero-dependency Python CLI policy-as-code auditor evaluating Microsoft Entra ID & RBAC JSON exports for privilege creep, MFA gaps, stale guests, and Conditional Access drift.
