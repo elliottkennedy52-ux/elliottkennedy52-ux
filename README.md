@@ -13,8 +13,9 @@ Enterprise IT & Information Security professional with **5+ years** of experienc
 
 ### Featured Security Engineering Projects
 
-* **[`security-lab-suite`](https://github.com/elliottkennedy52-ux/security-lab-suite)** — Unified Python `tkinter` desktop GUI control plane and `.desktop` launcher wrapping 12 security engineering & auditing CLI tools into a single workflow.
+* **[`security-lab-suite`](https://github.com/elliottkennedy52-ux/security-lab-suite)** — Unified Python `tkinter` desktop GUI control plane and `.desktop` launcher wrapping 13 security engineering & auditing CLI tools into a single workflow.
 * **[`linux-edr-agent`](https://github.com/elliottkennedy52-ux/linux-edr-agent)** — Zero-dependency Python Linux Endpoint Detection & Response (EDR) and File Integrity Monitoring (FIM) agent detecting reverse shells, privilege escalation, and file tampering with active quarantine containment.
+* **[`suricata-nids-lab`](https://github.comelliottkennedy52-ux/suricata-nids-lab)** — Rootless Python CLI wrapper and custom Suricata IDS ruleset inspecting `.pcap` captures and normalizing `eve.json` alerts with MITRE ATT&CK mappings.
 * **[`ioc-enricher`](https://github.com/elliottkennedy52-ux/ioc-enricher)** — Zero-dependency Python CLI tool for SOC analysts and incident responders extracting defanged IoCs (IPs, domains, SHA-256 hashes), enriching against threat intel feeds with subdomain inheritance, and generating SOAR containment playbooks.
 * **[`email-auth-phish-auditor`](https://github.com/elliottkennedy52-ux/email-auth-phish-auditor)** — Zero-dependency Python CLI auditor inspecting raw `.eml` emails and `SPF`/`DKIM`/`DMARC` DNS posture for spoofing, dangerous attachments, and phishing URLs.
 * **[`sbom-supply-chain-auditor`](https://github.com/elliottkennedy52-ux/sbom-supply-chain-auditor)** — Zero-dependency Python CLI auditor inspecting CycloneDX SBOMs and `requirements.txt` manifests for NTIA metadata gaps, typosquatting, and vulnerable dependencies.
